@@ -12,7 +12,7 @@ class Product(models.Model):
     price_sale = models.DecimalField(max_digits=12, decimal_places=2, null=True, blank=True)
     currency = models.CharField(max_length=16, default="UAH")
     product_url = models.URLField(blank=True)
-    rating_count = models.PositiveIntegerField(default=0)
+    rating_count = models.PositiveIntegerField(null=True, blank=True)
     screen_size = models.CharField(max_length=64, blank=True)
     resolution = models.CharField(max_length=64, blank=True)
     characteristics = models.JSONField(default=dict, blank=True)
